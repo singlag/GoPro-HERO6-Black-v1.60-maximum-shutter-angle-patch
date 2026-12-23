@@ -1,0 +1,1 @@
+# GoPro-HERO6-Black-v1.60-maximum-shutter-angle-patch
